@@ -81,3 +81,9 @@ php_parking_project/
 - PDO for database operations
 - Template inclusion instead of Jinja2
 - Native PHP password hashing
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
